@@ -1,0 +1,277 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7f2;
+    color: #333;
+}
+
+/* Navigation Bar */
+
+header {
+    background: #164b2b;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Home */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #164b2b, #83a93b);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin: 12px;
+    line-height: 1.6;
+}
+
+/* Button */
+
+.btn {
+    display: inline-block;
+    background: #f4c542;
+    color: #222;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* About */
+
+.about,
+.products,
+.contact {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.about h2,
+.products h2,
+.contact h2 {
+    color: #164b2b;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Product Cards */
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    padding: 40px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.product-card h3 {
+    color: #164b2b;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+
+footer {
+    background: #164b2b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* Product Images */
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card h3 {
+    padding: 15px 10px 5px;
+}
+
+.product-card p {
+    padding: 10px 15px 20px;
+    line-height: 1.5;
+}
+
+
+
+/* WhatsApp Enquiry Button Design */
+
+.product-card button {
+    background: #16843b;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 10px 0 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.product-card button:hover {
+    background: #0d5c28;
+}
+
+
+.map-container {
+    margin-top: 30px;
+    padding: 15px;
+    background: #f5f8f5;
+    border-radius: 10px;
+}
+
+.map-container h3 {
+    color: #16843b;
+    margin-bottom: 15px;
+}
+
+.map-container iframe {
+    border-radius: 10px;
+}
+
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    /* Navigation */
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+        padding: 10px 0;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: 50px 15px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    /* Product Cards */
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card {
+        width: 100%;
+    }
+
+    /* Sections */
+    section {
+        padding: 35px 15px;
+    }
+
+    /* Contact */
+    .map-container iframe {
+        height: 250px;
+    }
+
+    /* WhatsApp Button */
+    .whatsapp-float {
+        bottom: 15px;
+        right: 15px;
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+}
